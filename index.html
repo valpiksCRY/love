@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Шуточный сайт-заявление на создание самой красивой семьи."
+    />
+    <title>Заявление на брак</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site">
+      <section class="hero" id="top">
+        <div class="hero__shade"></div>
+        <nav class="nav" aria-label="Навигация">
+          <a class="nav__brand" href="#top">Love.gov</a>
+          <a class="nav__link" href="#application">Заявление</a>
+        </nav>
+
+        <div class="hero__content">
+          <p class="eyebrow">Проект документа</p>
+          <h1>Заявление о намерении быть вместе</h1>
+          <p class="hero__lead">
+            Небольшая официальная страница с одним главным вопросом. Если
+            заявление будет принято, ниже сформируется свидетельство, которое
+            можно красиво сохранить скриншотом.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#application">Заполнить</a>
+            <a class="button button--ghost" href="#certificate"
+              >Посмотреть финал</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="ribbon" aria-label="Статусы заявления">
+        <div>
+          <span>Статус</span>
+          <strong>На рассмотрении</strong>
+        </div>
+        <div>
+          <span>Срок рассмотрения</span>
+          <strong>Без давления</strong>
+        </div>
+        <div>
+          <span>Госпошлина</span>
+          <strong>Хорошее настроение</strong>
+        </div>
+      </section>
+
+      <section class="section" id="application">
+        <div class="section__intro">
+          <p class="eyebrow">Форма 14-Love</p>
+          <h2>Заявление</h2>
+          <p>
+            Заполняется добровольно. После подписи появится официальный
+            финальный лист, а ответ будет отправлен автоматически.
+          </p>
+        </div>
+
+        <form class="form-panel" id="proposalForm">
+          <label class="field">
+            <span>Имя в документе</span>
+            <input
+              name="name"
+              type="text"
+              autocomplete="name"
+              placeholder="Например, Ира"
+              maxlength="40"
+            />
+          </label>
+
+          <fieldset class="term-group">
+            <legend>Срок действия</legend>
+            <label>
+              <input type="radio" name="term" value="Бессрочно" checked />
+              <span>
+                <strong>Бессрочно</strong>
+                <small>Без даты окончания</small>
+              </span>
+            </label>
+            <label>
+              <input type="radio" name="term" value="На всю жизнь" />
+              <span>
+                <strong>На всю жизнь</strong>
+                <small>С ежегодным продлением чувств</small>
+              </span>
+            </label>
+            <label>
+              <input type="radio" name="term" value="До глубокой старости" />
+              <span>
+                <strong>До глубокой старости</strong>
+                <small>С архивом общих фотографий</small>
+              </span>
+            </label>
+          </fieldset>
+
+          <fieldset class="choice-group">
+            <legend>Какие условия принимаются?</legend>
+            <label>
+              <input
+                type="checkbox"
+                name="terms"
+                value="Будить по утрам особенным способом"
+              />
+              <span
+                >Будить по утрам особенным способом (кофе тут ни при чём)</span
+              >
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                name="terms"
+                value="Использовать кровать строго по назначению... и не только для сна"
+              />
+              <span
+                >Использовать кровать строго по назначению... и не только для
+                сна</span
+              >
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                name="terms"
+                value="Хвалить мой внешний вид, даже когда на мне ничего нет"
+              />
+              <span>Хвалить мой внешний вид, даже когда на мне ничего нет</span>
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                name="terms"
+                value="Не сдерживать стоны и громкие признания"
+              />
+              <span>Не сдерживать стоны и громкие признания</span>
+            </label>
+          </fieldset>
+
+          <label class="field">
+            <span>Комментарий к заявлению</span>
+            <textarea
+              name="wish"
+              rows="4"
+              placeholder="Можно оставить пожелание или условие"
+              maxlength="180"
+            ></textarea>
+          </label>
+
+          <div class="decision">
+            <button class="button button--primary" type="submit">
+              Подписать заявление
+            </button>
+            <button class="button button--soft" id="maybeButton" type="button">
+              Вернуться позже
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section section--split" id="certificate">
+        <div class="certificate" aria-live="polite">
+          <div class="certificate__meta">
+            <span>Документ N 01-LOVE</span>
+            <span>Личное дело</span>
+          </div>
+          <p class="eyebrow">Свидетельство</p>
+          <h2>Заявление принято</h2>
+          <p id="certificateText">
+            Настоящим подтверждается намерение быть рядом, выбирать друг друга и
+            строить общее будущее.
+          </p>
+          <dl>
+            <div>
+              <dt>Невеста</dt>
+              <dd id="certName">Имя не указано</dd>
+            </div>
+            <div>
+              <dt>Срок</dt>
+              <dd id="certTerm">Бессрочно</dd>
+            </div>
+            <div>
+              <dt>Дата</dt>
+              <dd id="certDate"></dd>
+            </div>
+            <div class="certificate-note">
+              <dt>Комментарий</dt>
+              <dd id="certWish">Без комментария</dd>
+            </div>
+            <div class="certificate-note">
+              <dt>Условия</dt>
+              <dd id="certTerms">
+                Целовать даже когда вредничаем, обниматься без предварительной
+                записи
+              </dd>
+            </div>
+          </dl>
+          <div class="signature-row" aria-label="Подписи">
+            <div>
+              <span class="signature-mark" id="brideSignature">Подписано</span>
+              <strong>Подпись невесты</strong>
+            </div>
+            <div>
+              <span class="signature-mark">Данил</span>
+              <strong>Подпись жениха</strong>
+            </div>
+            <div class="certificate__stamp">Принято</div>
+          </div>
+        </div>
+
+        <div class="certificate-actions">
+          <button
+            class="button button--primary"
+            id="downloadButton"
+            type="button"
+          >
+            Скачать сертификат
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <p class="visually-hidden" id="sendStatus" aria-live="polite">
+      Ответ еще не отправлялся
+    </p>
+    <textarea
+      class="visually-hidden"
+      id="resultMessage"
+      readonly
+      tabindex="-1"
+    ></textarea>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
